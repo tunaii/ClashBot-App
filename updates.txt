@@ -1,0 +1,5 @@
+code=1
+name=1.0.0
+file=Reqify-1.0.0-build1.apk
+sha256=8bca3a9e166e3650a2576370687dcf815c0fbf51c9717ca5fc3ee24bece95762
+new=First version of Reqify
