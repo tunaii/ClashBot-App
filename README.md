@@ -23,6 +23,9 @@ Android app for rooted cloud phones.
   - **Slow Phone**: gives the game twice as much time
 - **Auto Donation**: coming soon
 
+While Auto Request, FIX CC Slice or the ID Changer is running, the upper left corner of the game shows the progress, for example
+*ID 40 · 37/50*: account 40, the 37th of 50.
+
 A running task goes on by itself after a restart of the phone. *Stop* or *Close* ends it for good.
 
 ## You need

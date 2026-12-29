@@ -1,5 +1,6 @@
-code=1
-name=1.0.0
-file=Reqify-1.0.0-build1.apk
-sha256=8bca3a9e166e3650a2576370687dcf815c0fbf51c9717ca5fc3ee24bece95762
-new=First version of Reqify
+code=2
+name=1.0.1
+file=Reqify-1.0.1-build2.apk
+sha256=f0af6beb895058ac4ba55290e0553701a9f51b41a7cf5823b82fee4b093b3d19
+new=Progress in the upper left corner of the game, for example ID 40 · 37/50
+new=It works in Auto Request, FIX CC Slice and the ID Changer
