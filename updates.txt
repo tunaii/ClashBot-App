@@ -1,6 +1,7 @@
-code=2
+code=3
 name=1.0.1
-file=Reqify-1.0.1-build2.apk
-sha256=f0af6beb895058ac4ba55290e0553701a9f51b41a7cf5823b82fee4b093b3d19
-new=Progress in the upper left corner of the game, for example ID 40 · 37/50
-new=It works in Auto Request, FIX CC Slice and the ID Changer
+file=Reqify-1.0.1-build3.apk
+sha256=b3a2211781b5f6465e5915e97de423d3e2690ad563ba9e209ca855b60d596c61
+new=Insert Consent Agreement works with big folders (1000 accounts)
+new=Shows how many accounts are finished
+new=Accounts that already have the file are skipped
