@@ -1,7 +1,9 @@
-code=3
-name=1.0.1
-file=Reqify-1.0.1-build3.apk
-sha256=b3a2211781b5f6465e5915e97de423d3e2690ad563ba9e209ca855b60d596c61
-new=Insert Consent Agreement works with big folders (1000 accounts)
-new=Shows how many accounts are finished
-new=Accounts that already have the file are skipped
+code=4
+name=1.1.0
+file=Reqify-1.1.0-build4.apk
+sha256=bbaf473805ea5091e0118ab25200d2fc5f7f26fee6e6117fa02a8911bd66a2e9
+new=Join/Leave Clan: your accounts join a clan from your list or leave their clan
+new=Name Change: new names for your accounts, only when the change is free
+new=Game Cleanup: opens the free chests of your accounts
+new=Join & Stay works with clans that are Invite only
+new=FIX CC Slice and partly filled clan castles work better
