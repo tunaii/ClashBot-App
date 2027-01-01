@@ -3,5 +3,5 @@ name=1.1.1
 file=Reqify-1.1.1-build5.apk
 sha256=f59769e9da1d5a9132b75e2aba451751c714b431bc6adb139be66c6c578656c6
 new=Game Cleanup: opens the Hoggy Bank and card packs too
-new=Game Cleanup: Close dialogues closes the Gold Pass offer and the card event, never buys anything
+new=Game Cleanup: closes the Gold Pass offer and the card event, never buys
 new=Game Cleanup: works with English and Chinese accounts
