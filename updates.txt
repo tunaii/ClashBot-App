@@ -1,9 +1,7 @@
-code=4
-name=1.1.0
-file=Reqify-1.1.0-build4.apk
-sha256=bbaf473805ea5091e0118ab25200d2fc5f7f26fee6e6117fa02a8911bd66a2e9
-new=Join/Leave Clan: your accounts join a clan from your list or leave their clan
-new=Name Change: new names for your accounts, only when the change is free
-new=Game Cleanup: opens the free chests of your accounts
-new=Join & Stay works with clans that are Invite only
-new=FIX CC Slice and partly filled clan castles work better
+code=5
+name=1.1.1
+file=Reqify-1.1.1-build5.apk
+sha256=f59769e9da1d5a9132b75e2aba451751c714b431bc6adb139be66c6c578656c6
+new=Game Cleanup: opens the Hoggy Bank and card packs too
+new=Game Cleanup: Close dialogues closes the Gold Pass offer and the card event, never buys anything
+new=Game Cleanup: works with English and Chinese accounts

@@ -14,7 +14,8 @@ Android app for rooted cloud phones.
     the account sends a request to join, which the clan has to accept. *Leave* lets the accounts leave their clan
   - **Name Change**: gives your accounts new names (numbered, the same for all, or from a list), only when the change is free.
     It cannot be undone, and the game allows the next change after 7 days
-  - **Game Cleanup**: opens the free chests of your accounts, never with gems. *Close dialogues* is coming soon
+  - **Game Cleanup**: opens the free chests, the Hoggy Bank and the card packs of your accounts, never with gems. *Close dialogues*
+    also closes the Gold Pass offer and the dialogue of the card event, and never buys anything
 - **Auto Request**: requests troops for your accounts, any troops or the ones you choose (also from an army link). Troops that are
   already in the clan castle are removed first, so new ones can be donated
   - **Req & Stay**: the accounts stay in their clan
