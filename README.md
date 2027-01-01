@@ -9,13 +9,16 @@ Android app for rooted cloud phones.
 - **Manage IDs**
   - **ID Changer**: switches to another account ID. In the window above the game, arrows choose the account before or after,
     only *Confirm* loads it
-  - **Insert Consent Agreement**: stops the privacy pop-up in the game
   - **Join/Leave Clan**: *Join* lets every account join the first clan of your list that has a place. If a clan is *Invite only*,
     the account sends a request to join, which the clan has to accept. *Leave* lets the accounts leave their clan
-  - **Name Change**: gives your accounts new names (numbered, the same for all, or from a list), only when the change is free.
-    It cannot be undone, and the game allows the next change after 7 days
-  - **Game Cleanup**: opens the free chests, the Hoggy Bank and the card packs of your accounts, never with gems. *Close dialogues*
-    also closes the Gold Pass offer and the dialogue of the card event, and never buys anything
+  - **Game Cleanup**: opens the free chests, the Hoggy Bank and the card packs of your accounts, never with gems, and collects the star
+    bonus. *Close dialogues* also closes the Gold Pass offer and goes through the dialogues of the card event, the new forge and the clan
+    capital. It never buys anything. The dialogue of the clan capital gives the capital gold of the account to an upgrade once
+  - **ID Settings**
+    - **Insert Consent Agreement**: stops the privacy pop-up in the game
+    - **Game Language**: sets the game to Chinese or English in all your accounts, without opening it
+    - **Name Change**: gives your accounts new names (numbered, the same for all, or from a list), only when the change is free.
+      It cannot be undone, and the game allows the next change after 7 days
 - **Auto Request**: requests troops for your accounts, any troops or the ones you choose (also from an army link). Troops that are
   already in the clan castle are removed first, so new ones can be donated
   - **Req & Stay**: the accounts stay in their clan
